@@ -14,7 +14,7 @@ gallery-dl==1.32.21       # via -r reqs/requirements.in
 html2text==2025.4.15      # via -r reqs/requirements.in
 idna==3.20                # via requests, yarl
 inform==1.37              # via nestedtext
-instagrapi @ git+https://github.com/subzeroid/instagrapi@84964dcb706962cca5f3fdc99a30f046c120d043  # via -r reqs/requirements.in
+instagrapi @ git+https://github.com/subzeroid/instagrapi@e108e0481f720d1cc68975f7048c721511f000b4  # via -r reqs/requirements.in
 instaloader==4.16.1       # via -r reqs/requirements.in
 multidict==7.2.1          # via aiohttp, yarl
 mutagen==1.48.1           # via yt-dlp
@@ -34,7 +34,7 @@ sentry-sdk==3.0.2         # via structlog-sentry, -r reqs/sentry-requirements.in
 six==1.17.0               # via inform
 stamina==26.2.0           # via -r reqs/requirements.in
 structlog==26.1.0         # via structlog-sentry, -r reqs/requirements.in
-structlog-sentry==2.1.0   # via -r reqs/sentry-requirements.in
+structlog-sentry==2.3.0   # via -r reqs/sentry-requirements.in
 tenacity==9.2.1           # via stamina
 typing-extensions==4.16.0  # via pydantic, pydantic-core, typing-inspection
 typing-inspection==0.4.5  # via pydantic

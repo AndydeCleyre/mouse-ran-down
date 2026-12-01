@@ -16,7 +16,7 @@ gallery-dl==1.32.21       # via -c reqs/../mouse_ran_down/requirements.txt, -r r
 html2text==2025.4.15      # via -c reqs/../mouse_ran_down/requirements.txt, -r reqs/requirements.in
 idna==3.20                # via requests, yarl, -c reqs/../mouse_ran_down/requirements.txt
 inform==1.37              # via nestedtext, -c reqs/../mouse_ran_down/requirements.txt
-instagrapi @ git+https://github.com/subzeroid/instagrapi@84964dcb706962cca5f3fdc99a30f046c120d043  # via -c reqs/../mouse_ran_down/requirements.txt, -r reqs/requirements.in
+instagrapi @ git+https://github.com/subzeroid/instagrapi@e108e0481f720d1cc68975f7048c721511f000b4  # via -c reqs/../mouse_ran_down/requirements.txt, -r reqs/requirements.in
 instaloader==4.16.1       # via -c reqs/../mouse_ran_down/requirements.txt, -r reqs/requirements.in
 ipython==9.19.1           # via -r reqs/dev-requirements.in
 ipython-pygments-lexers==1.1.1  # via ipython
@@ -56,7 +56,7 @@ ssort==0.19.0             # via -r reqs/dev-requirements.in
 stack-data==0.6.3         # via ipython
 stamina==26.2.0           # via -c reqs/../mouse_ran_down/requirements.txt, -r reqs/requirements.in
 structlog==26.1.0         # via structlog-sentry, -c reqs/../mouse_ran_down/requirements.txt, -r reqs/requirements.in
-structlog-sentry==2.1.0   # via -c reqs/../mouse_ran_down/requirements.txt, -r reqs/sentry-requirements.in
+structlog-sentry==2.3.0   # via -c reqs/../mouse_ran_down/requirements.txt, -r reqs/sentry-requirements.in
 tenacity==9.2.1           # via stamina, -c reqs/../mouse_ran_down/requirements.txt
 traitlets==5.16.1         # via ipython, matplotlib-inline
 typing-extensions==4.16.0  # via pydantic, pydantic-core, pyright, typing-inspection, -c reqs/../mouse_ran_down/requirements.txt
