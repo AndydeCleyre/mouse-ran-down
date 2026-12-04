@@ -14,12 +14,12 @@ executing==2.3.0          # via stack-data
 frozenlist==1.8.0         # via aiohttp, aiosignal, -c reqs/../mouse_ran_down/requirements.txt
 gallery-dl==1.32.21       # via -c reqs/../mouse_ran_down/requirements.txt, -r reqs/requirements.in
 html2text==2025.4.15      # via -c reqs/../mouse_ran_down/requirements.txt, -r reqs/requirements.in
-idna==3.20                # via requests, yarl, -c reqs/../mouse_ran_down/requirements.txt
+idna==3.21                # via requests, yarl, -c reqs/../mouse_ran_down/requirements.txt
 inform==1.37              # via nestedtext, -c reqs/../mouse_ran_down/requirements.txt
-instagrapi @ git+https://github.com/subzeroid/instagrapi@e108e0481f720d1cc68975f7048c721511f000b4  # via -c reqs/../mouse_ran_down/requirements.txt, -r reqs/requirements.in
+instagrapi @ git+https://github.com/subzeroid/instagrapi@a1473262685ab33856b50dc3177965059f316406  # via -c reqs/../mouse_ran_down/requirements.txt, -r reqs/requirements.in
 instaloader==4.16.1       # via -c reqs/../mouse_ran_down/requirements.txt, -r reqs/requirements.in
 ipython==9.19.1           # via -r reqs/dev-requirements.in
-ipython-pygments-lexers==1.1.1  # via ipython
+ipython-pygments-lexers==1.2.0  # via ipython
 jedi==0.20.1              # via ipython
 markdown-it-py==4.3.0     # via rich
 matplotlib-inline==0.2.2  # via ipython
@@ -63,7 +63,7 @@ typing-extensions==4.16.0  # via pydantic, pydantic-core, pyright, typing-inspec
 typing-inspection==0.4.5  # via pydantic, -c reqs/../mouse_ran_down/requirements.txt
 tzdata==2026.6            # via arrow, python-dateutil, -c reqs/../mouse_ran_down/requirements.txt
 urllib3==2.8.0            # via requests, sentry-sdk, yt-dlp, -c reqs/../mouse_ran_down/requirements.txt
-wcwidth==0.9.5            # via prompt-toolkit
+wcwidth==0.9.6            # via prompt-toolkit
 websockets==17.4          # via yt-dlp, -c reqs/../mouse_ran_down/requirements.txt
 yarl==1.25.1              # via aiohttp, -c reqs/../mouse_ran_down/requirements.txt
 yt-dlp==2026.11.23        # via -c reqs/../mouse_ran_down/requirements.txt, -r reqs/requirements.in
