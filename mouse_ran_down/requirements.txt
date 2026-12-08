@@ -14,7 +14,7 @@ gallery-dl==1.32.22       # via -r reqs/requirements.in
 html2text==2025.4.15      # via -r reqs/requirements.in
 idna==3.21                # via requests, yarl
 inform==1.37              # via nestedtext
-instagrapi @ git+https://github.com/subzeroid/instagrapi@d79a72c82871f87dfefb141da49cfa43d28f5a1f  # via -r reqs/requirements.in
+instagrapi @ git+https://github.com/subzeroid/instagrapi@1cfc2879f9a65214ace9769b808fe3dbc7b8adbc  # via -r reqs/requirements.in
 instaloader==4.16.1       # via -r reqs/requirements.in
 multidict==7.2.1          # via aiohttp, yarl
 mutagen==1.48.1           # via yt-dlp
