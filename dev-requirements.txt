@@ -49,8 +49,8 @@ pytelegrambotapi==4.38.0  # via -c reqs/../mouse_ran_down/requirements.txt, -r r
 python-dateutil==4.0.0    # via arrow, -c reqs/../mouse_ran_down/requirements.txt
 requests==2.34.2          # via gallery-dl, instagrapi, instaloader, pytelegrambotapi, yt-dlp, -c reqs/../mouse_ran_down/requirements.txt
 rich==15.0.0              # via -r reqs/dev-requirements.in
-ruff==0.17.6              # via -r reqs/dev-requirements.in
-sentry-sdk==3.0.2         # via structlog-sentry, -c reqs/../mouse_ran_down/requirements.txt, -r reqs/sentry-requirements.in
+ruff==0.17.7              # via -r reqs/dev-requirements.in
+sentry-sdk==3.1.0         # via structlog-sentry, -c reqs/../mouse_ran_down/requirements.txt, -r reqs/sentry-requirements.in
 six==1.17.0               # via inform, -c reqs/../mouse_ran_down/requirements.txt
 ssort==0.19.0             # via -r reqs/dev-requirements.in
 stack-data==0.6.3         # via ipython
