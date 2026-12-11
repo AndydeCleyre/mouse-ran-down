@@ -12,7 +12,7 @@ curl-cffi==0.17.1         # via instagrapi, yt-dlp
 frozenlist==1.8.0         # via aiohttp, aiosignal
 gallery-dl==1.32.22       # via -r reqs/requirements.in
 html2text==2025.4.15      # via -r reqs/requirements.in
-idna==3.21                # via requests, yarl
+idna==3.22                # via requests, yarl
 inform==1.37              # via nestedtext
 instagrapi @ git+https://github.com/subzeroid/instagrapi@1cfc2879f9a65214ace9769b808fe3dbc7b8adbc  # via -r reqs/requirements.in
 instaloader==4.16.1       # via -r reqs/requirements.in

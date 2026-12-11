@@ -14,7 +14,7 @@ executing==2.3.0          # via stack-data
 frozenlist==1.8.0         # via aiohttp, aiosignal, -c reqs/../mouse_ran_down/requirements.txt
 gallery-dl==1.32.22       # via -c reqs/../mouse_ran_down/requirements.txt, -r reqs/requirements.in
 html2text==2025.4.15      # via -c reqs/../mouse_ran_down/requirements.txt, -r reqs/requirements.in
-idna==3.21                # via requests, yarl, -c reqs/../mouse_ran_down/requirements.txt
+idna==3.22                # via requests, yarl, -c reqs/../mouse_ran_down/requirements.txt
 inform==1.37              # via nestedtext, -c reqs/../mouse_ran_down/requirements.txt
 instagrapi @ git+https://github.com/subzeroid/instagrapi@1cfc2879f9a65214ace9769b808fe3dbc7b8adbc  # via -c reqs/../mouse_ran_down/requirements.txt, -r reqs/requirements.in
 instaloader==4.16.1       # via -c reqs/../mouse_ran_down/requirements.txt, -r reqs/requirements.in
