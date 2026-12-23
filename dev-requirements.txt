@@ -42,7 +42,7 @@ pycparser==3.12           # via cffi, -c reqs/../mouse_ran_down/requirements.txt
 pycryptodomex==3.24.2     # via instagrapi, yt-dlp, -c reqs/../mouse_ran_down/requirements.txt
 pydantic==2.14.4          # via instagrapi, -c reqs/../mouse_ran_down/requirements.txt
 pydantic-core==2.50.5     # via pydantic, -c reqs/../mouse_ran_down/requirements.txt
-pygments==2.21.0          # via ipython, ipython-pygments-lexers, rich
+pygments==2.21.1          # via ipython, ipython-pygments-lexers, rich
 pyright==1.1.414          # via -r reqs/dev-requirements.in
 pysocks==1.7.1            # via instagrapi, -c reqs/../mouse_ran_down/requirements.txt
 pytelegrambotapi==4.38.0  # via -c reqs/../mouse_ran_down/requirements.txt, -r reqs/requirements.in
