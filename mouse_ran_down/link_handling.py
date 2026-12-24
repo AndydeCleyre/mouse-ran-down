@@ -84,7 +84,7 @@ class LinkHandlers:
             ),
             'x': r'(https://x\.com/[^/]+/status/\d+|https://t.co/[^/]+)',
             'bluesky': r'https://bsky\.app/profile/[^/]+/post/[^/]+',
-            'insta': r'https://www\.instagram\.com/([^/]+/)?(p|reel)/(?P<shortcode>[^/]+).*',
+            'insta': r'https://www\.instagram\.com/([^/]+/)?(p|reel|share)/(?P<shortcode>[^/]+).*',
             'vreddit': r'https://v\.redd\.it/[^/]+',
             'reddit': r'https://(www|old)\.reddit\.com/(r|user)/[^/]+/(comments|s)/[a-zA-Z0-9_/]+(\?.*)?',
             'youtube': (
