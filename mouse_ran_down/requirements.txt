@@ -15,7 +15,7 @@ html2text==2025.4.15      # via -r reqs/requirements.in
 idna==3.22                # via requests, yarl
 inform==1.37              # via nestedtext
 instagrapi @ git+https://github.com/subzeroid/instagrapi@3ca85866c6aec8c0e1d4f085e0a88f0eecb14aae  # via -r reqs/requirements.in
-instaloader==4.16.1       # via -r reqs/requirements.in
+instaloader==4.16.2       # via -r reqs/requirements.in
 multidict==7.3.0          # via aiohttp, yarl
 mutagen==1.48.1           # via yt-dlp
 nestedtext==3.8           # via -r reqs/requirements.in
