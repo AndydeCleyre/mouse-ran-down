@@ -63,7 +63,7 @@ typing-extensions==4.16.0  # via pydantic, pydantic-core, pyright, typing-inspec
 typing-inspection==0.4.5  # via pydantic, -c reqs/../mouse_ran_down/requirements.txt
 tzdata==2026.6            # via arrow, python-dateutil, -c reqs/../mouse_ran_down/requirements.txt
 urllib3==2.8.1            # via requests, sentry-sdk, yt-dlp, -c reqs/../mouse_ran_down/requirements.txt
-wcwidth==0.9.6            # via prompt-toolkit
+wcwidth==0.9.7            # via prompt-toolkit
 websockets==17.4          # via yt-dlp, -c reqs/../mouse_ran_down/requirements.txt
 yarl==1.25.1              # via aiohttp, -c reqs/../mouse_ran_down/requirements.txt
 yt-dlp==2026.12.12        # via -c reqs/../mouse_ran_down/requirements.txt, -r reqs/requirements.in
