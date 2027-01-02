@@ -19,7 +19,7 @@ instaloader==4.16.2       # via -r reqs/requirements.in
 multidict==7.3.0          # via aiohttp, yarl
 mutagen==1.48.1           # via yt-dlp
 nestedtext==3.8           # via -r reqs/requirements.in
-pillow==13.0.0            # via instagrapi, -r reqs/requirements.in
+pillow==13.1.0            # via instagrapi, -r reqs/requirements.in
 plumbum==2.0.2            # via -r reqs/requirements.in
 propcache==0.5.4          # via aiohttp, yarl
 pycparser==3.13           # via cffi

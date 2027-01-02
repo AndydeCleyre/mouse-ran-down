@@ -31,7 +31,7 @@ nodeenv==1.12.0           # via pyright
 parso==0.8.8              # via jedi
 pathspec==1.1.1           # via ssort
 pexpect==4.9.0            # via ipython
-pillow==13.0.0            # via instagrapi, -c reqs/../mouse_ran_down/requirements.txt, -r reqs/requirements.in
+pillow==13.1.0            # via instagrapi, -c reqs/../mouse_ran_down/requirements.txt, -r reqs/requirements.in
 plumbum==2.0.2            # via -c reqs/../mouse_ran_down/requirements.txt, -r reqs/requirements.in
 prompt-toolkit==3.0.53    # via ipython
 propcache==0.5.4          # via aiohttp, yarl, -c reqs/../mouse_ran_down/requirements.txt
